@@ -1,0 +1,19 @@
+Experiment A - Original EuroSAT RGB - Final Test Metrics
+============================================================
+Test Accuracy       : 98.2000%
+Weighted Precision  : 0.982134
+Weighted Recall     : 0.982000
+Weighted F1-score   : 0.981967
+
+Per-class Precision / Recall / F1:
+------------------------------------------------------------
+AnnualCrop                 P=0.9895  R=0.9400  F1=0.9641  support=100
+Forest                     P=0.9804  R=1.0000  F1=0.9901  support=100
+HerbaceousVegetation       P=0.9802  R=0.9900  F1=0.9851  support=100
+Highway                    P=0.9899  R=0.9800  F1=0.9849  support=100
+Industrial                 P=0.9901  R=1.0000  F1=0.9950  support=100
+Pasture                    P=0.9604  R=0.9700  F1=0.9652  support=100
+PermanentCrop              P=0.9608  R=0.9800  F1=0.9703  support=100
+Residential                P=1.0000  R=0.9900  F1=0.9950  support=100
+River                      P=0.9802  R=0.9900  F1=0.9851  support=100
+SeaLake                    P=0.9899  R=0.9800  F1=0.9849  support=100

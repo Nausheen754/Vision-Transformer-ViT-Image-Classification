@@ -1,0 +1,17 @@
+5-Fold Cross-Validation Results
+============================================================
+Model: vit_tiny_patch16_224 (ImageNet pretrained)
+Dataset: fixed 10,000 EuroSAT RGB images from split.csv
+Seed: 42 | StratifiedKFold n_splits=5 shuffle=True
+
+Fold 1 Accuracy: 98.15%  (P=0.9818, R=0.9815, F1=0.9815)
+Fold 2 Accuracy: 98.15%  (P=0.9816, R=0.9815, F1=0.9815)
+Fold 3 Accuracy: 97.75%  (P=0.9780, R=0.9775, F1=0.9776)
+Fold 4 Accuracy: 98.00%  (P=0.9801, R=0.9800, F1=0.9800)
+Fold 5 Accuracy: 98.10%  (P=0.9816, R=0.9810, F1=0.9810)
+
+Mean Accuracy : 98.03% +/- 0.17%
+Mean Precision: 0.9806 +/- 0.0016
+Mean Recall   : 0.9803 +/- 0.0017
+Mean F1       : 0.9803 +/- 0.0017
+============================================================

@@ -1,0 +1,26 @@
+Fold 2 — Validation Metrics (best checkpoint)
+============================================================
+Best epoch           : 20
+Accuracy             : 98.1500%
+Weighted Precision   : 0.981561
+Weighted Recall      : 0.981500
+Weighted F1-score    : 0.981473
+
+Classification Report:
+                      precision    recall  f1-score   support
+
+          AnnualCrop     0.9698    0.9650    0.9674       200
+              Forest     0.9950    0.9950    0.9950       200
+HerbaceousVegetation     0.9561    0.9800    0.9679       200
+             Highway     0.9804    1.0000    0.9901       200
+          Industrial     1.0000    0.9950    0.9975       200
+             Pasture     0.9500    0.9500    0.9500       200
+       PermanentCrop     0.9793    0.9450    0.9618       200
+         Residential     0.9950    1.0000    0.9975       200
+               River     0.9950    0.9900    0.9925       200
+             SeaLake     0.9950    0.9950    0.9950       200
+
+            accuracy                         0.9815      2000
+           macro avg     0.9816    0.9815    0.9815      2000
+        weighted avg     0.9816    0.9815    0.9815      2000
+
